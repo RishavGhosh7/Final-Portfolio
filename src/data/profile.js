@@ -193,10 +193,12 @@ export const leetcodeRating = {
 
 export const leetcodeBadges = {
   annual: [
+    { name: "200 Days Badge 2026", image: "/badges/200-days.png", date: "2026-11-09" },
     { name: "100 Days Badge 2026", image: "/badges/100-days.png", date: "2026-07-30" },
     { name: "50 Days Badge 2026", image: "/badges/50-days.png", date: "2026-06-10" },
   ],
   daily: [
+    { name: "Nov 2026", image: "/badges/nov-2026.png", date: "2026-11-30" },
     { name: "Oct 2026", image: "/badges/oct-2026.png", date: "2026-10-31" },
     { name: "Sep 2026", image: "/badges/sep-2026.png", date: "2026-09-30" },
     { name: "Aug 2026", image: "/badges/aug-2026.png", date: "2026-08-31" },
