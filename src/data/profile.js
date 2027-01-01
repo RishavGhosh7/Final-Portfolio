@@ -205,7 +205,7 @@ export const leetcodeBadges = {
     { name: "Aug 2026", image: "/badges/aug-2026.png", date: "2026-08-31" },
     { name: "Jul 2026", image: "/badges/jul-2026.png", date: "2026-07-31" },
     { name: "Jun 2026", image: "/badges/jun-2026.png", date: "2026-06-30" },
-    { name: "May 2026", image: "/badges/may-2026.png", note: "Active on profile" },
+    { name: "May 2026", image: "/badges/may-2026.png", date: "2026-05-31" },
   ],
 };
 
