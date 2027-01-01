@@ -125,6 +125,7 @@ export default function About() {
             <span className="rating-copy">
               <span>{leetcodeRating.label}</span>
               <span>{leetcodeRating.note}</span>
+              <span>Global rank {leetcodeRating.rank}</span>
             </span>
           </p>
           <BadgeGroup label="Annual medals" badges={leetcodeBadges.annual} />

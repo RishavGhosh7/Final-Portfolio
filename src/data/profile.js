@@ -189,6 +189,7 @@ export const leetcodeRating = {
   value: "1,838",
   label: "Contest rating",
   note: "Top 6.9%",
+  rank: "61,803 / 897,632",
 };
 
 export const leetcodeBadges = {
