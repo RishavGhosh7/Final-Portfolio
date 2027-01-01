@@ -198,6 +198,7 @@ export const leetcodeBadges = {
     { name: "50 Days Badge 2026", image: "/badges/50-days.png", date: "2026-06-10" },
   ],
   daily: [
+    { name: "Dec 2026", image: "/badges/dec-2026.png", date: "2026-12-31" },
     { name: "Nov 2026", image: "/badges/nov-2026.png", date: "2026-11-30" },
     { name: "Oct 2026", image: "/badges/oct-2026.png", date: "2026-10-31" },
     { name: "Sep 2026", image: "/badges/sep-2026.png", date: "2026-09-30" },
